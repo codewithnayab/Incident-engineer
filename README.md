@@ -73,3 +73,5 @@ Every incident case must meet the following requirements:
 - **Authentic evidence:** Logs must contain the actual captured output from the failing run. Do not fabricate or manually alter incident evidence.
 
 The goal is to create realistic, reproducible debugging incidents that evaluate an agent's ability to investigate failures, identify root causes, and implement correct fixes without modifying or weakening the tests.
+
+#Built as a submission to the micro1 Frontier Engineering Challenge 2026.
