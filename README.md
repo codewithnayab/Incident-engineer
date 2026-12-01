@@ -1,6 +1,8 @@
 # Incident Case Format
 
 Each incident in `cases/case_NNN_<slug>/` is a self-contained, reproducible debugging scenario.
+<img width="1536" height="1024" alt="IncidentLab_ AI Debugging Benchmark" src="https://github.com/user-attachments/assets/288a072d-2bff-4e22-86cc-5835d7612263" />
+
 
 ## Directory Structure
 
